@@ -1,0 +1,7 @@
+import model SMEFTsim_topU3l_MwScheme_UFO-massless_VH
+define p = g u c d s b u~ c~ d~ s~ b~
+define j = p
+define l+ = e+ mu+ ta+
+define l- = e- mu- ta-
+generate p p > z h SMHLOOP=0 NPprop=0 NP<=1, z > l+ l- , h > b b~ 
+output ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4 -nojpeg

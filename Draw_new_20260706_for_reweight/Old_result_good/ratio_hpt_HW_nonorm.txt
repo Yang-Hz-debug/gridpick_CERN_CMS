@@ -1,0 +1,19 @@
+# Higgs pT bin ratio (SMEFT / SM) for HW - nonorm
+# --------------------------------------------------
+
+#=== Per plotting pT bins ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16
+       0       50     80615     83016     84659  ||   0.95223   0.98059
+      50      100     94605     95147     95254  ||   0.99319   0.99888
+     100      150     42807     41907     41363  ||   1.03491   1.01315
+     150      250     24293     23302     22517  ||   1.07887   1.03486
+     250      700      7495      6513      6120  ||   1.22467   1.06422
+
+#=== Per 10 GeV bins (last bin >=490) ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16
+       0       60    103642    106502    108178  ||   0.95807   0.98451
+      60      120     93376     93159     93066  ||   1.00333   1.00100
+     120      200     38065     36593     35884  ||   1.06078   1.01976
+     200      300     10602     10237      9665  ||   1.09695   1.05918
+     300      450      3303      2760      2548  ||   1.29631   1.08320
+     450  9999999      1012       749       659  ||   1.53566   1.13657

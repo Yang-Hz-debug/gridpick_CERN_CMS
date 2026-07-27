@@ -1,0 +1,31 @@
+# Higgs pT bin ratio (SMEFT / SM) for HW - norm
+# --------------------------------------------------
+
+#=== Per plotting pT bins ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16
+       0       50     80615     83016     84659  ||   1.26218   1.09707
+      50      100     94605     95147     95254  ||   1.31647   1.11753
+     100      150     42807     41907     41363  ||   1.37177   1.13350
+     150      250     24293     23302     22517  ||   1.43005   1.15779
+     250      700      7495      6513      6120  ||   1.62331   1.19063
+
+#===bins (last bin >=490) ===
+# bin_low  bin_high  nevt_HW0p4  nevt_HW0p16  nevt_SM  ||  ratio_HW0p4  ratio_HW0p16
+       0       60      103642    106502    108178        ||   1.26992   1.10145
+      60      120       93376     93159     93066        ||   1.32992   1.11990
+     120      200       38065     36593     35884        ||   1.40606   1.14089
+     200      300       10602     10237      9665        ||   1.45401   1.18500
+     300      450        3303      2760      2548        ||   1.71826   1.21187
+     450    99999        1012       749       659        ||   2.03552   1.27158
+
+
+#=== Per 10 GeV bins (last bin >=490) ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p4  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HW0p16
+       0       60    103642    106502    108178  ||   1.26992   1.10145
+      60      120     93376     93159     93066  ||   1.32992   1.11990
+     120      200     38065     36593     35884  ||   1.40606   1.14089
+     200      300     10602     10237      9665  ||   1.45401   1.18500
+     300      450      3303      2760      2548  ||   1.71826   1.21187
+     450    99999      1012       749       659  ||   2.03552   1.27158
+
+

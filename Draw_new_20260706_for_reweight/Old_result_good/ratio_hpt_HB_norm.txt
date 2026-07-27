@@ -1,0 +1,33 @@
+# Higgs pT bin ratio (SMEFT / SM) for HB - norm
+# --------------------------------------------------
+
+#=== Per plotting pT bins ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35
+       0       50     83172     83947     84534     82672     84659  ||   1.06677   1.03491   1.01523   1.12073
+      50      100     95097     95570     95729     94204     95254  ||   1.08405   1.04715   1.02180   1.13502
+     100      150     41825     41347     41392     41617     41363  ||   1.09797   1.04329   1.01744   1.15471
+     150      250     23040     22607     22219     23727     22517  ||   1.11106   1.04786   1.00327   1.20934
+     250      700      6736      6440      6041      7587      6120  ||   1.19514   1.09826   1.00360   1.42277
+
+
+
+#==bins (last bin >=490) ===
+# bin_low  bin_high  ||Nevent  HB0p9   HB0p45     HB0p18    HB1p35     SM     ||Ratio  HB0p9      HB0p45   HB0p18     HB1p35
+       0       60    ||       106615    107685    108313    105802    108178  ||       1.07015   1.03893   1.01800   1.12246
+      60      120    ||        93105     93044     93295     92425     93066  ||       1.08630   1.04344   1.01923   1.13976
+     120      200    ||        36652     36085     35878     36888     35884  ||       1.10908   1.04954   1.01656   1.17978
+     200      300    ||         9872      9684      9376     10583      9665  ||       1.10910   1.04574   0.98633   1.25667
+     300      450    ||         2888      2761      2494      3191      2548  ||       1.23073   1.13094   0.99518   1.43729
+     450    99999    ||          868       741       644      1111       659  ||       1.43021   1.17356   0.99359   1.93484
+
+#=== Per 10 GeV bins (last bin >=490) ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35
+       0       60    106615    107685    108313    105802    108178  ||   1.07015   1.03893   1.01800   1.12246
+      60      120     93105     93044     93295     92425     93066  ||   1.08630   1.04344   1.01923   1.13976
+     120      200     36652     36085     35878     36888     35884  ||   1.10908   1.04954   1.01656   1.17978
+     200      300      9872      9684      9376     10583      9665  ||   1.10910   1.04574   0.98633   1.25667
+     300      450      2888      2761      2494      3191      2548  ||   1.23073   1.13094   0.99518   1.43729
+     450    99999       868       741       644      1111       659  ||   1.43021   1.17356   0.99359   1.93484
+
+
+

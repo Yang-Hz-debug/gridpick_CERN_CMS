@@ -1,0 +1,19 @@
+# Higgs pT bin ratio (SMEFT / SM) for HB - nonorm
+# --------------------------------------------------
+
+#=== Per plotting pT bins ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35
+       0       50     83172     83947     84534     82672     84659  ||   0.98244   0.99159   0.99852   0.97653
+      50      100     95097     95570     95729     94204     95254  ||   0.99835   1.00332   1.00499   0.98898
+     100      150     41825     41347     41392     41617     41363  ||   1.01117   0.99961   1.00070   1.00614
+     150      250     23040     22607     22219     23727     22517  ||   1.02323   1.00400   0.98677   1.05374
+     250      700      6736      6440      6041      7587      6120  ||   1.10065   1.05229   0.98709   1.23971
+
+#=== Per 10 GeV bins (last bin >=490) ===
+# bin_low  bin_high  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35  nevt_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_SM  ||  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p9  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p45  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB0p18  ratio_ZH_Hto2B_Zto2L_SMEFTsim_topU3l_HB1p35
+       0       60    106615    107685    108313    105802    108178  ||   0.98555   0.99544   1.00125   0.97804
+      60      120     93105     93044     93295     92425     93066  ||   1.00042   0.99976   1.00246   0.99311
+     120      200     36652     36085     35878     36888     35884  ||   1.02140   1.00560   0.99983   1.02798
+     200      300      9872      9684      9376     10583      9665  ||   1.02142   1.00197   0.97010   1.09498
+     300      450      2888      2761      2494      3191      2548  ||   1.13344   1.08359   0.97881   1.25235
+     450  9999999       868       741       644      1111       659  ||   1.31715   1.12443   0.97724   1.68589
