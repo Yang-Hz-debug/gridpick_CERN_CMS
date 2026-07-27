@@ -106,12 +106,19 @@ Checks `*.err` files for "Directory not empty" errors to identify failed Condor 
 
 ### Step 1: Generate gridpacks
 ```bash
-./gridpack_generation.sh <card_name>
+#./gridpack_generation.sh <card_name>  I not use this way
+
+see https://github.com/Yang-Hz-debug/HTcondor_for-SMEFT-gridpick is how i make gridpick, and i suggest you could try to run this in local first.
 ```
 
 ### Step 2: Submit event generation
 ```bash
 cd Draw_new_20260706_for_reweight
+
+#first:
+./run_all.sh                   # To extract gridpicks
+
+
 module load lxbatch/eossubmit   # For EOS submission
 ./submit_condor_jobs.sh         # Submit HTcondor jobs
 ```
