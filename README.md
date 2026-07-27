@@ -9,7 +9,7 @@ SMEFT_gridpack_tools/
 ├── gridpack_generation.sh              # Generate gridpacks from cards
 ├── runcmsgrid_LO.sh                    # Run LO gridpack locally
 ├── runcmsgrid_NLO.sh                   # Run NLO gridpack locally
-├── submit_gridpack_generation.sh       # Submit gridpack generation jobs  I not use these like submit_gridpack_*.sh Please use the way in           Draw_new_20260706_for_reweight to genlhe event and see https://github.com/Yang-Hz-debug/HTcondor_for-SMEFT-gridpick to gen gridpick
+├── submit_gridpack_generation.sh       # Submit gridpack generation jobs !!!! I not use these way like submit_gridpack_*.sh Please use the way in Draw_new_20260706_for_reweight to genlhe event and see https://github.com/Yang-Hz-debug/HTcondor_for-SMEFT-gridpick to gen gridpick
 ├── submit_gridpack_generation_local.sh # Submit gridpack generation locally
 ├── submit_condor_gridpack_generation.sh # Submit gridpack generation via Condor
 │
